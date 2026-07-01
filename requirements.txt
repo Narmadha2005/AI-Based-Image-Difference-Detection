@@ -1,0 +1,10 @@
+streamlit
+opencv-python
+numpy
+pillow
+matplotlib
+scikit-image
+PyMuPDF
+reportlab
+google-generativeai
+pandas
